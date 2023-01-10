@@ -19,7 +19,8 @@ Ik heb mijn Buttons veranderd naar onze styleguide. kijk hieronder:
 
 _Stukje code:_ <br>
 
-```
+```css
+
 .btn::before{
     content: "";
     position: absolute;
