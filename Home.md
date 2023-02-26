@@ -1,2 +1,7 @@
-**Website url:** https://ibadr49.github.io/all-human-accessible-website/
+# Find ur way:
 
+[Analyse]{https://github.com/iBadr49/look-and-feel-corporate-identity/wiki/1.-Analyse}
+[Ontwerpen]{https://github.com/iBadr49/look-and-feel-corporate-identity/wiki/1.-Analyse}
+[Bouwen]{https://github.com/iBadr49/look-and-feel-corporate-identity/wiki/3.-Bouwen}
+[Integreren]{https://github.com/iBadr49/look-and-feel-corporate-identity/wiki/4.-Integreren}
+[Testen]{https://github.com/iBadr49/look-and-feel-corporate-identity/wiki/5.-Testen}
